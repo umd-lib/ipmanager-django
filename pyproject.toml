@@ -20,7 +20,6 @@ version = "1.0.1"
 requires-python = ">=3.14.9"
 dependencies = [
     "binarytree~=6.5",
-    "certifi>=2026.10.19",
     "click~=8.1",
     "django~=5.2.9",
     "django-umd-lib-style~=1.2",
@@ -32,6 +31,11 @@ dependencies = [
     "urlobject~=3.0.0",
     "waitress~=3.0",
     "whitenoise~=6.9"
+]
+
+[tool.uv]
+constraint-dependencies = [
+    "certifi>=2026.10.19",
 ]
 
 [dependency-groups]
